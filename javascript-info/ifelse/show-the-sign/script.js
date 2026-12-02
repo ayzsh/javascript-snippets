@@ -1,4 +1,4 @@
-const userInput = prompt("Enter a number of your choice.", 0f);
+const userInput = prompt("Enter a number of your choice.", 0);
 
 if (userInput > 0) {
   alert(1);
