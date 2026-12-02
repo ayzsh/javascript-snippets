@@ -1,4 +1,4 @@
-const userInput = prompt("What is the official name of jsvascript?", "")
+const userInput = prompt("What is the official name of javascript?", "")
 
 const answer = "ECMAScript"
 
